@@ -3,6 +3,7 @@ import "./globals.css";
 import { AuthProvider } from "@/context/AuthContext";
 import { PklProvider } from "@/context/PklContext";
 import DashboardShell from "@/components/DashboardShell";
+import SwalToastConfig from "@/components/SwalToastConfig";
 
 export const metadata: Metadata = {
   title: "Si-PKL | Sistem Manajemen Praktik Kerja Lapangan SMK",
@@ -17,6 +18,7 @@ export default function RootLayout({
   return (
     <html lang="id">
       <body className="antialiased bg-slate-50 text-slate-800">
+        <SwalToastConfig />
         <AuthProvider>
           <PklProvider>
             <DashboardShell>{children}</DashboardShell>
